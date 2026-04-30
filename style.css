@@ -1,0 +1,250 @@
+body{
+    font-family: 'Century Gothic', Calibri,serif;
+    font-size: 13px;
+    margin: 0;
+    padding: 0;
+}
+h1{
+    font-size: 40px;
+    font-weight: normal;
+    text-align: center;
+}
+header{
+    height: 100px;
+}
+footer{
+    height: 80px;
+    padding-top: 30px;
+    text-align: center;
+
+    background-color: #c5c5c5;
+    border-top: 2px solid #aaa;
+}
+nav {
+    width: 100%;
+    background-color: #424558;
+}
+nav ul{
+    margin: 0;
+    padding: 0;
+
+}
+
+nav li{
+    list-style-type: none;
+    float: left;
+}
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 20px 30px;
+    color: white;
+    text-transform: uppercase;
+    font-size: 15px;
+}
+.table{
+    display: table;
+    margin: 0 auto;
+}
+.menu-ind:hover,.presentation{
+    border-top: 5px solid #4C8;
+    background-color: rgb(64, 200,130,0.15);
+}
+.menu-exp:hover,.parcours{
+    border-top: 5px solid #f1dc4f;
+    background-color: rgb(241,211,79,0.15);
+ 
+
+}
+
+.menu-hob:hover,.competence{
+    border-top: 5px solid blue; 
+    background-color: rgb(000,122 192,0.15);
+  
+}
+
+nav li:hover a {
+    padding: 15px 30 20 30;
+}
+section{
+    width: 100%;
+    min-height: 300px;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+
+    
+
+}
+
+.sec{
+    margin: 0px 10%;
+    
+}
+.letf{
+    float:left;
+    width: 30%;
+
+}
+.right{
+    float: left;
+    width: 70%;
+}
+.cletf,.cright,.sousletf,.sousright{
+    width: 30%;
+    float:left;
+    
+    
+}
+.competence{
+    font-family: 'arial',sans-serif;
+    max-width: 800px;
+    margin: 0 auto;padding: 20px;
+    
+}
+.sec{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.competence h1{
+    margin-bottom: 30px;
+    text-align:center ;
+    padding-bottom: 10px;
+}
+.sec::after, .exp::after,.reco::after{
+    content: "";
+    display: table;
+    clear:both;
+}
+.orange{
+    border-top: 5px solid #e47d26;
+    background-color: rgb(228,117 ,38,0.15);
+    margin-bottom: 0px;
+}
+.rose{
+    border-top: 5px solid #e44d96;
+    background-color: rgb(228,77 ,128,0.15);
+    margin-bottom: 0px;
+
+}
+.vert{
+     border-top: 5px solid #5f6;
+    background-color: rgb(70,240,80 ,0.15);
+
+
+}
+.blue{
+     border-top: 5px solid rgb(222, 230, 234);
+     background-color: rgba(228, 239, 239, 0.15);
+     
+
+} 
+.jaune{
+     border-top: 5px solid #f3e241;
+    background-color: rgba(251, 250, 247, 0.934);
+    margin-bottom: 0px;
+
+}
+.rouge{
+     border-top: 5px solid #e44d26;
+    background-color: rgb(228,77,38,0.15);
+
+}
+.liftexp{
+    width: 45%;
+    float: left;
+}
+.rightexp{
+   width: 50%;
+    float: left; 
+    margin-left: 5%;
+}
+.leftexp img{
+    width: 50%;
+    max-width: 400px;
+}
+.leftexp img ,.rightexp p{
+    float: left;;
+}
+
+
+
+
+.sous{
+    text-align: center;
+}
+
+
+
+@media screen  and (max-width:780px){
+    header{
+        height: 50px;
+    }
+    h1{
+        font-size: 30px;
+        margin: 20px 0px 0px 0px;
+    }
+    nav li a {
+        font-size: 12px;
+        padding: 10px;
+    }
+    nav li:hover{
+        padding: 5px 10px 10px 10px;
+    }
+    
+}
+   nav a {
+
+            color: white;
+
+            margin: 0 10px;
+
+            text-decoration: none;
+
+        }
+
+        section {
+
+            padding: 40px;
+
+        }
+
+        .card {
+
+            background: #f0f0f1;
+
+            padding: 20px;
+
+            margin: 15px 0;
+
+            border-radius: 10px;
+
+        }
+
+        .skills span {
+
+            display: inline-block;
+
+            background: #38bdf8;
+
+            color: rgb(247, 244, 244);
+
+            padding: 5px 10px;
+
+            margin: 5px;
+
+            border-radius: 5px;
+
+        }
+
+        footer {
+
+            
+
+            text-align: center;
+
+            padding: 15px;
+
+        }
+
+    </style>
